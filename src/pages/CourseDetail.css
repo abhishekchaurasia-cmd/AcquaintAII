@@ -1,0 +1,97 @@
+.course-detail-page {
+    /* Wrapper styles */
+}
+
+/* Course Header Section Removed - replaced by PageHeader */
+
+.course-detail-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+
+.course-info-card,
+.course-syllabus,
+.enrollment-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.course-info-card h2,
+.course-syllabus h3,
+.enrollment-card h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.course-meta {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.course-syllabus ul {
+    padding-left: 0;
+}
+
+.course-syllabus li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.check-icon {
+    color: var(--secondary);
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+.enrollment-card {
+    position: sticky;
+    top: 100px;
+}
+
+.price-tag {
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+}
+
+.enrollment-card p {
+    margin-bottom: 20px;
+    color: var(--text-light);
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+    .course-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .enrollment-card {
+        position: static;
+    }
+}

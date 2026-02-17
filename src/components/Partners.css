@@ -1,0 +1,51 @@
+.partners-section {
+    padding: 40px 0;
+    background-color: var(--bg-light);
+    overflow: hidden;
+    text-align: center;
+}
+
+.partners-title {
+    color: var(--text-light);
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+}
+
+.partners-carousel {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.partners-track {
+    display: flex;
+    gap: 40px;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+
+.partner-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ccc;
+    white-space: nowrap;
+    padding: 0 20px;
+    transition: color 0.3s;
+}
+
+.partner-logo:hover {
+    color: var(--primary);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
